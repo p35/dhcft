@@ -1,0 +1,14 @@
+@charset "UTF-8";
+/* CSS Document */
+
+.dhcft-white {
+	background-color: white;
+}
+
+.hero {
+  background-image: url("https://assets.nhs.uk/prod/images/A_0218_exercise-main_FKW1X7.width-690.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 4rem 0;
+}
+

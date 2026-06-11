@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Example - NHS.UK</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://assets.nhs.uk/fonts/FrutigerLTW01-55Roman.woff2" type="font/woff2" rel="preload" as="font" crossorigin="">
+<link href="https://assets.nhs.uk/fonts/FrutigerLTW01-65Bold.woff2" type="font/woff2" rel="preload" as="font" crossorigin="">
+  <link rel="stylesheet" href="nhsuk-frontend-10.3.1.min.css">
+<link rel="stylesheet" href="dhcft-template.css">
+</head>
+<body>
+  <script>
+  document.body.className += ' js-enabled' +
+    ('noModule' in HTMLScriptElement.prototype
+      ? ' nhsuk-frontend-supported'
+      : '');
+</script>
+
+<header class="nhsuk-header nhsuk-header--organisation nhsuk-header--blue" role="banner" data-module="nhsuk-header">
+  <div class="nhsuk-header__container nhsuk-width-container">
+    <div class="nhsuk-header__service">
+      <a class="nhsuk-header__service-logo" href="#" aria-label="NHS Anytown Anyplace Anywhere NHS Foundation Trust homepage">
+        <svg class="nhsuk-header__logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" height="40" width="100" focusable="false" role="img" aria-label="NHS">
+          <title>NHS</title>
+          <path fill="currentcolor" d="M200 0v80H0V0h200Zm-27.5 5.5c-14.5 0-29 5-29 22 0 10.2 7.7 13.5 14.7 16.3l.7.3c5.4 2 10.1 3.9 10.1 8.4 0 6.5-8.5 7.5-14 7.5s-12.5-1.5-16-3.5L135 70c5.5 2 13.5 3.5 20 3.5 15.5 0 32-4.5 32-22.5 0-19.5-25.5-16.5-25.5-25.5 0-5.5 5.5-6.5 12.5-6.5a35 35 0 0 1 14.5 3l4-13.5c-4.5-2-12-3-20-3Zm-131 2h-22l-14 65H22l9-45h.5l13.5 45h21.5l14-65H64l-9 45h-.5l-13-45Zm63 0h-18l-13 65h17l6-28H117l-5.5 28H129l13.5-65H125L119.5 32h-20l5-24.5Z" />
+        </svg>
+        <span class="nhsuk-header__organisation-name">Derbyshire Healthcare</span></span><span class="nhsuk-header__organisation-name-descriptor">NHS Foundation Trust</span>
+      </a>
+    </div>
+    <search class="nhsuk-header__search">
+      <form class="nhsuk-header__search-form" id="search" action="https://www.nhs.uk/search/" method="get" novalidate>
+        <div class="nhsuk-form-group">
+          <label class="nhsuk-label nhsuk-u-visually-hidden" for="search-field">
+            Search the Anytown Anyplace Anywhere website
+          </label>
+          <div class="nhsuk-input-wrapper">
+            <input class="nhsuk-input" id="search-field" name="q" type="search" autocomplete="off" placeholder="Search">
+            <button class="nhsuk-button nhsuk-button--small" data-module="nhsuk-button" type="submit">
+              <svg class="nhsuk-icon nhsuk-icon--search" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" focusable="false" role="img" aria-label="Search">
+                <title>Search</title>
+                <path d="m20.7 19.3-4.1-4.1a7 7 0 1 0-1.4 1.4l4 4.1a1 1 0 0 0 1.5 0c.4-.4.4-1 0-1.4ZM6 11a5 5 0 1 1 10 0 5 5 0 0 1-10 0Z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </form>
+    </search>
+  </div>
+  <nav class="nhsuk-header__navigation nhsuk-header__navigation--blue" aria-label="Menu">
+    <div class="nhsuk-header__navigation-container nhsuk-width-container">
+      <ul class="nhsuk-header__navigation-list">
+        <li class="nhsuk-header__navigation-item">
+          <a class="nhsuk-header__navigation-link" href="#">About</a>
+        </li>
+        <li class="nhsuk-header__navigation-item nhsuk-header__navigation-item--current">
+          <a class="nhsuk-header__navigation-link" href="#" aria-current="true"><strong class="nhsuk-header__navigation-item-current-fallback">Services</strong></a>
+        </li>
+        <li class="nhsuk-header__navigation-item">
+          <a class="nhsuk-header__navigation-link" href="#">Get involved</a>
+        </li>
+        <li class="nhsuk-header__navigation-item">
+          <a class="nhsuk-header__navigation-link" href="#">Recieve help</a>
+        </li>
+        <li class="nhsuk-header__navigation-item">
+          <a class="nhsuk-header__navigation-link" href="#">Work with us</a>
+        </li>
+		<li class="nhsuk-header__navigation-item">
+          <a class="nhsuk-header__navigation-link" href="#">Contact</a>
+        </li>
+        <li class="nhsuk-header__menu" hidden>
+          <button class="nhsuk-header__menu-toggle nhsuk-header__navigation-link" id="toggle-menu" aria-expanded="false">
+            <span class="nhsuk-u-visually-hidden">Browse </span>More
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+	
+<section class="dhcft-white">
+    <div class="nhsuk-width-container">
+
+      <div class="nhsuk-grid-row">
+        <div class="nhsuk-grid-column-one-half nhsuk-u-padding-top-5 nhsuk-u-padding-bottom-5">
+          <h1 class="nhsuk-header-xl">
+            Derbyshire Healthcare is here for you
+          </h1>
+          <p class="nhsuk-body-l">We pride ourselves on putting patients and service users at the centre of everything we do. </p>
+        </div>
+  <div class="nhsuk-grid-column-one-half">
+      <img src="/image.jpg" alt="">ss
+  </div>
+      </div>
+
+    </div>
+</section>
+	
+
+	
+
+
+
+<section class="nhsuk-section">
+    <div class="nhsuk-width-container nhsuk-u-padding-top-5 nhsuk-u-padding-bottom-5">
+
+      <div class="nhsuk-grid-row">
+		  <div class="nhsuk-grid-column-full">
+          <div class="nhsuk-u-reading-width">
+            
+              <h2>What are you looking for?</h2>
+            
+            
+          </div>
+        </div>
+        <div class="nhsuk-grid-column-one-third">
+          
+          <div class="nhsuk-card nhsuk-card--clickable">
+  <img class="nhsuk-card__img" src="https://assets.nhs.uk/prod/images/A_0218_exercise-main_FKW1X7.width-690.jpg" alt="">
+  <div class="nhsuk-card__content">
+    <h2 class="nhsuk-card__heading nhsuk-heading-m">
+      <a class="nhsuk-card__link" href="#">Exercise</a>
+    </h2>
+    <p class="nhsuk-card__description">Programmes, workouts and tips to get you moving and improve your fitness and wellbeing</p>
+  </div>
+</div>
+
+        </div>
+		  <div class="nhsuk-grid-column-one-third">
+          
+          <div class="nhsuk-card nhsuk-card--clickable">
+  <img class="nhsuk-card__img" src="https://assets.nhs.uk/prod/images/A_0218_exercise-main_FKW1X7.width-690.jpg" alt="">
+  <div class="nhsuk-card__content">
+    <h2 class="nhsuk-card__heading nhsuk-heading-m">
+      <a class="nhsuk-card__link" href="#">Exercise</a>
+    </h2>
+    <p class="nhsuk-card__description">Programmes, workouts and tips to get you moving and improve your fitness and wellbeing</p>
+  </div>
+</div>
+
+        </div>
+		  <div class="nhsuk-grid-column-one-third">
+          
+          <div class="nhsuk-card nhsuk-card--clickable">
+  <img class="nhsuk-card__img" src="https://assets.nhs.uk/prod/images/A_0218_exercise-main_FKW1X7.width-690.jpg" alt="">
+  <div class="nhsuk-card__content">
+    <h2 class="nhsuk-card__heading nhsuk-heading-m">
+      <a class="nhsuk-card__link" href="#">Exercise</a>
+    </h2>
+    <p class="nhsuk-card__description">Programmes, workouts and tips to get you moving and improve your fitness and wellbeing</p>
+  </div>
+</div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+<footer class="nhsuk-footer" role="contentinfo">
+  <div class="nhsuk-width-container">
+    <div class="nhsuk-footer__navigation nhsuk-grid-row">
+      <div class="nhsuk-grid-column-one-quarter">
+        <ul class="nhsuk-footer__list">
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Home</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Health A to Z</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">NHS services</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Live Well</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Mental health</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Care and support</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Accessibility statement</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Pregnancy</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">COVID-19</a>
+          </li>
+        </ul>
+      </div>
+      <div class="nhsuk-grid-column-one-quarter">
+        <ul class="nhsuk-footer__list">
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">NHS App</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Find my NHS number</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">View your GP health records</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">View your test results</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">About the NHS</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Healthcare abroad</a>
+          </li>
+        </ul>
+      </div>
+      <div class="nhsuk-grid-column-one-quarter">
+        <ul class="nhsuk-footer__list">
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Other NHS websites</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Profile editor login</a>
+          </li>
+        </ul>
+      </div>
+      <div class="nhsuk-grid-column-one-quarter">
+        <ul class="nhsuk-footer__list">
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">About us</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Give us feedback</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Accessibility statement</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Our policies</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Cookies</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="nhsuk-footer__meta">
+      <p class="nhsuk-body-s">© Crown copyright</p>
+    </div>
+  </div>
+</footer>
+
+  <script src="nhsuk-frontend-10.3.1.min.js"></script>
+
+</body>
+</html>

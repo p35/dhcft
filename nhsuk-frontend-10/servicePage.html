@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Example - NHS.UK</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://assets.nhs.uk/fonts/FrutigerLTW01-55Roman.woff2" type="font/woff2" rel="preload" as="font" crossorigin="">
+<link href="https://assets.nhs.uk/fonts/FrutigerLTW01-65Bold.woff2" type="font/woff2" rel="preload" as="font" crossorigin="">
+  <link rel="stylesheet" href="nhsuk-frontend-10.3.1.min.css">
+<link rel="stylesheet" href="dhcft-template.css">
+</head>
+<body>
+  <script>
+  document.body.className += ' js-enabled' +
+    ('noModule' in HTMLScriptElement.prototype
+      ? ' nhsuk-frontend-supported'
+      : '');
+</script>
+
+<header class="nhsuk-header nhsuk-header--organisation nhsuk-header--blue" role="banner" data-module="nhsuk-header">
+  <div class="nhsuk-header__container nhsuk-width-container">
+    <div class="nhsuk-header__service">
+      <a class="nhsuk-header__service-logo" href="#" aria-label="NHS Anytown Anyplace Anywhere NHS Foundation Trust homepage">
+        <svg class="nhsuk-header__logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" height="40" width="100" focusable="false" role="img" aria-label="NHS">
+          <title>NHS</title>
+          <path fill="currentcolor" d="M200 0v80H0V0h200Zm-27.5 5.5c-14.5 0-29 5-29 22 0 10.2 7.7 13.5 14.7 16.3l.7.3c5.4 2 10.1 3.9 10.1 8.4 0 6.5-8.5 7.5-14 7.5s-12.5-1.5-16-3.5L135 70c5.5 2 13.5 3.5 20 3.5 15.5 0 32-4.5 32-22.5 0-19.5-25.5-16.5-25.5-25.5 0-5.5 5.5-6.5 12.5-6.5a35 35 0 0 1 14.5 3l4-13.5c-4.5-2-12-3-20-3Zm-131 2h-22l-14 65H22l9-45h.5l13.5 45h21.5l14-65H64l-9 45h-.5l-13-45Zm63 0h-18l-13 65h17l6-28H117l-5.5 28H129l13.5-65H125L119.5 32h-20l5-24.5Z" />
+        </svg>
+        <span class="nhsuk-header__organisation-name">Derbyshire Healthcare</span></span><span class="nhsuk-header__organisation-name-descriptor">NHS Foundation Trust</span>
+      </a>
+    </div>
+    <search class="nhsuk-header__search">
+      <form class="nhsuk-header__search-form" id="search" action="https://www.nhs.uk/search/" method="get" novalidate>
+        <div class="nhsuk-form-group">
+          <label class="nhsuk-label nhsuk-u-visually-hidden" for="search-field">
+            Search the Anytown Anyplace Anywhere website
+          </label>
+          <div class="nhsuk-input-wrapper">
+            <input class="nhsuk-input" id="search-field" name="q" type="search" autocomplete="off" placeholder="Search">
+            <button class="nhsuk-button nhsuk-button--small" data-module="nhsuk-button" type="submit">
+              <svg class="nhsuk-icon nhsuk-icon--search" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" focusable="false" role="img" aria-label="Search">
+                <title>Search</title>
+                <path d="m20.7 19.3-4.1-4.1a7 7 0 1 0-1.4 1.4l4 4.1a1 1 0 0 0 1.5 0c.4-.4.4-1 0-1.4ZM6 11a5 5 0 1 1 10 0 5 5 0 0 1-10 0Z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </form>
+    </search>
+  </div>
+  <nav class="nhsuk-header__navigation nhsuk-header__navigation--blue" aria-label="Menu">
+    <div class="nhsuk-header__navigation-container nhsuk-width-container">
+      <ul class="nhsuk-header__navigation-list">
+        <li class="nhsuk-header__navigation-item">
+          <a class="nhsuk-header__navigation-link" href="#">About</a>
+        </li>
+        <li class="nhsuk-header__navigation-item nhsuk-header__navigation-item--current">
+          <a class="nhsuk-header__navigation-link" href="#" aria-current="true"><strong class="nhsuk-header__navigation-item-current-fallback">Services</strong></a>
+        </li>
+        <li class="nhsuk-header__navigation-item">
+          <a class="nhsuk-header__navigation-link" href="#">Get involved</a>
+        </li>
+        <li class="nhsuk-header__navigation-item">
+          <a class="nhsuk-header__navigation-link" href="#">Recieve help</a>
+        </li>
+        <li class="nhsuk-header__navigation-item">
+          <a class="nhsuk-header__navigation-link" href="#">Work with us</a>
+        </li>
+		<li class="nhsuk-header__navigation-item">
+          <a class="nhsuk-header__navigation-link" href="#">Contact</a>
+        </li>
+        <li class="nhsuk-header__menu" hidden>
+          <button class="nhsuk-header__menu-toggle nhsuk-header__navigation-link" id="toggle-menu" aria-expanded="false">
+            <span class="nhsuk-u-visually-hidden">Browse </span>More
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<section class="dhcft-white">
+	<div class="nhsuk-width-container">
+
+
+    <div class="nhsuk-width-container nhsuk-u-padding-top-7 nhsuk-u-padding-bottom-1">
+
+      <div class="nhsuk-grid-row">
+	    <div class="nhsuk-grid-column-one-half">
+            
+          <h1>Carsington Unit, Kingsway Hospital</h1>
+          <p class="nhsuk-lede-text">
+    The Carsington Unit is a 54-bedroom mental health adult acute unit based on the Kingsway Hospital site in Derby.
+  </p>
+            
+        </div>
+		  <div class="nhsuk-grid-column-one-half">
+            <img class="nhsuk-image__img" src="assets/images/carsington.jpg" alt="">
+              
+            
+        </div>
+		</div>
+
+      </div>
+	</div>
+</section>
+		
+<section>
+	
+		<div class="nhsuk-width-container nhsuk-u-padding-top-1 nhsuk-u-padding-bottom-5">
+			
+			
+			<nav class="nhsuk-breadcrumb" aria-label="Breadcrumb">
+  <ol class="nhsuk-breadcrumb__list">
+    <li class="nhsuk-breadcrumb__list-item">
+      <a class="nhsuk-breadcrumb__link" href="#">Home</a>
+    </li>
+    <li class="nhsuk-breadcrumb__list-item">
+      <a class="nhsuk-breadcrumb__link" href="#">Services</a>
+    </li>
+    <li class="nhsuk-breadcrumb__list-item">
+      <a class="nhsuk-breadcrumb__link" href="#">Inpatient hospital services</a>
+    </li>
+  </ol>
+  <a class="nhsuk-back-link" href="#">
+    <span class="nhsuk-u-visually-hidden">Back to</span> Inpatient hospital services
+  </a>
+  
+</nav>
+			
+	<article>
+    <div class="nhsuk-grid-row">
+      <div class="nhsuk-grid-column-two-thirds">
+
+    <p>The Carsington Unit is a 54-bedroom mental health adult acute unit based on the Kingsway Hospital site in Derby. The Carsington Unit has three wards called Dove Ward, Robin Ward and Wren Ward. Each ward has 18 single bedrooms for adults of working age.&nbsp;</p>
+    <p>The Carsington Unit is purpose built and is equipped with modern facilities and additional resources. It has a shared therapy suite incorporating and Activities of Daily Living kitchen, indoor fitness room, online library resource room, arts room and access to a secured roof terrace/sky garden for wards on the first floor.&nbsp;</p>
+    <p>All rooms are single and en suite, improving privacy and dignity and bringing our inpatient provision in line with national requirements.&nbsp;</p>
+    <p>Below, you can find the contact details for the unit and the unit guide shared with service users and carers.</p>
+
+
+        
+      
+    
+      
+        
+          
+
+<div class="nhsuk-inset-text">
+  <span class="nhsuk-u-visually-hidden">Information: </span>
+  <h2 data-block-key="nfc55"><b>Check waiting times</b></h2><p data-block-key="afshv">If you're waiting for a hospital appointment or treatment, you can use the My Planned Care website to check the waiting times at your hospital.</p><p data-block-key="31obl"><a href="https://www.myplannedcare.nhs.uk/">Check hospital waiting times on the My Planned Care website</a></p>
+</div>
+
+        
+      
+    
+  </section>
+
+
+  
+    
+
+
+  <section>
+
+    
+    
+      <h2>Maximum waiting times for non-urgent referrals</h2>
+    
+
+    
+      
+        
+          
+
+
+
+    <p data-block-key="mprk4">The maximum waiting time for non-urgent, consultant-led treatments is 18 weeks from the day your appointment is booked through the NHS e-Referral Service, or when the hospital or service receives your referral letter.</p><p data-block-key="3alq2">However, your right to an 18-week waiting time does not apply if:</p><ul><li data-block-key="3w6fw">you choose to wait longer</li><li data-block-key="2mj6y">delaying the start of your treatment is in your best clinical interests, for example, when stopping smoking or losing weight first is likely to improve the outcome of your treatment</li><li data-block-key="bzobw">it is clinically appropriate for your condition to be actively monitored in secondary care without clinical intervention or diagnostic procedures at that stage</li><li data-block-key="uwf24">you fail to attend appointments that you had chosen from a set of reasonable options</li><li data-block-key="q37zf">the treatment is no longer necessary</li></ul>
+
+        
+      
+    
+  </section>
+
+
+  
+    
+
+
+  <section>
+
+    
+    
+      <h2>What to expect following an urgent suspected cancer referral</h2>
+    
+
+    
+      
+        
+          
+
+
+
+    <p data-block-key="3p95s">If you’re referred for an urgent cancer check, cancer should be confirmed or ruled out within 28 days of the referral. This is part of the Faster Diagnosis Standard (FDS), which aims to diagnose and treat cancer as early as possible.</p><p data-block-key="ch0et">You’ll get a letter from the hospital within a few days of being referred to confirm they’ve received the referral. You should have an appointment with a specialist or to have tests soon afterwards (often within 2 weeks). Make sure you’re available for this appointment.</p><p data-block-key="crbk2">You have the legal right to ask to be seen or treated by a different provider if you're likely to wait longer than the maximum waiting time specified for your treatment.</p><p data-block-key="lvmjz">The hospital or integrated care board (ICB) will have to investigate and offer you a range of suitable alternative hospitals or clinics that would be able to see you sooner. If you're not happy with the organisation's response, you can complain. Find out more about <a href="https://www.england.nhs.uk/contact-us/feedback-and-complaints/complaint/">feedback and complaints about NHS services on the NHS England website</a>.</p><p data-block-key="1tl0e"><a href="https://www.england.nhs.uk/statistics/statistical-work-areas/cancer-waiting-times/">NHS England has more detailed statistics on cancer waiting times</a></p>
+
+        
+      
+    
+  </section>
+
+
+  
+    
+
+
+  <section>
+
+    
+    
+      <h2>Compare waiting times</h2>
+    
+
+    
+      
+        
+          
+
+
+
+    <p data-block-key="bec83">Waiting times may vary between hospitals, and you should consider this when choosing a hospital.</p><p data-block-key="5hul9">When you're referred for your first outpatient appointment, the <a href="/nhs-services/hospitals/book-an-appointment/">NHS e-Referral Service</a> lets you book the appointment at a hospital or clinic of your choice, on a date and at a time that suits you.</p><p data-block-key="bju2s">You can use the <a href="https://www.myplannedcare.nhs.uk/">My Planned Care website</a> to compare waiting times at different hospitals.</p><p data-block-key="csww8">The length of time you wait will depend on your specific treatment and clinical needs, and you could be seen quicker or wait longer than the waiting time shown.</p>
+
+        
+      
+    
+  </section>
+
+
+  
+    
+
+
+  <section>
+
+    
+    
+      <h2>What happens if my operation is cancelled at the last minute?</h2>
+    
+
+    
+      
+        
+          
+
+
+
+    <p data-block-key="ks14e">If the hospital or service cancels your operation at the last minute (on or after the <a href="/nhs-services/hospitals/going-into-hospital/going-into-hospital-as-a-patient/">day of admission</a>) and for non-clinical reasons, they should offer another binding date within 28 days or fund your treatment at a date and hospital of your choice.</p><p data-block-key="wn34l">If you're not offered an appointment within 28 days, you should complain to your local ICB. Find out more about <a href="https://www.england.nhs.uk/contact-us/feedback-and-complaints/complaint/">feedback and complaints about NHS services on the NHS England website</a>.</p><p data-block-key="x44k8">If your operation is cancelled before the day of admission, the hospital or service is not obliged to provide an alternative option within 28 days.</p><p data-block-key="11nrz">However, your right to start consultant-led treatment within a maximum waiting time still stands. If cancelling your appointment results in you having to wait longer, you have the right to ask the hospital or ICB to move you to a different provider.</p>
+
+        
+      
+    
+  </section>
+
+
+  
+
+
+      </div>
+
+      
+
+    </div>
+  </article>
+
+<ul class="nhsuk-grid-row nhsuk-card-group">
+      
+        <li class="nhsuk-grid-column-one-third nhsuk-card-group__item">
+          
+
+
+
+<div class="nhsuk-card">
+  <div class="nhsuk-card__content">
+    <h2 class="nhsuk-card__heading nhsuk-heading-m">
+      Address
+    </h2>
+    <div class="nhsuk-card__description"><p>Carsington Unit 
+Kingsway Hospital
+Derby
+DE22 3LZ</p></div>
+ 
+    
+  </div>
+</div>
+        </li>
+
+	        <li class="nhsuk-grid-column-one-half nhsuk-card-group__item">
+          
+
+
+
+<div class="nhsuk-card">
+  <div class="nhsuk-card__content">
+    <h2 class="nhsuk-card__heading nhsuk-heading-m">
+      Contact
+    </h2>
+    <div class="nhsuk-card__description"><p>Carsington reception - 01332 985440
+ 
+Dove Ward - 01332 985441
+Robin Ward - 01332 985442
+Wren Ward - 01332 985443</p></div>
+    
+  </div>
+</div>
+        </li>
+	        <li class="nhsuk-grid-column-one-third nhsuk-card-group__item">
+          
+
+
+
+<div class="nhsuk-card">
+  <div class="nhsuk-card__content">
+    <h2 class="nhsuk-card__heading nhsuk-heading-m">
+      Visiting times
+    </h2>
+    <div class="nhsuk-card__description"><p>About GP services, including how to find and register with a local GP and how to book an appointment</p></div>
+ 
+  </div>
+</div>
+        </li>
+      
+    </ul>
+  </section>
+
+		</div>
+		
+<footer class="nhsuk-footer" role="contentinfo">
+  <div class="nhsuk-width-container">
+    <div class="nhsuk-footer__navigation nhsuk-grid-row">
+      <div class="nhsuk-grid-column-one-quarter">
+        <ul class="nhsuk-footer__list">
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Home</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Health A to Z</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">NHS services</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Live Well</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Mental health</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Care and support</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Accessibility statement</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Pregnancy</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">COVID-19</a>
+          </li>
+        </ul>
+      </div>
+      <div class="nhsuk-grid-column-one-quarter">
+        <ul class="nhsuk-footer__list">
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">NHS App</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Find my NHS number</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">View your GP health records</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">View your test results</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">About the NHS</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Healthcare abroad</a>
+          </li>
+        </ul>
+      </div>
+      <div class="nhsuk-grid-column-one-quarter">
+        <ul class="nhsuk-footer__list">
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Other NHS websites</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Profile editor login</a>
+          </li>
+        </ul>
+      </div>
+      <div class="nhsuk-grid-column-one-quarter">
+        <ul class="nhsuk-footer__list">
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">About us</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Give us feedback</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Accessibility statement</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Our policies</a>
+          </li>
+          <li class="nhsuk-footer__list-item">
+            <a class="nhsuk-footer__list-item-link" href="#">Cookies</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="nhsuk-footer__meta">
+      <p class="nhsuk-body-s">© Crown copyright</p>
+    </div>
+  </div>
+</footer>
+
+  <script src="nhsuk-frontend-10.3.1.min.js"></script>
+
+</body>
+</html>
